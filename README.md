@@ -57,6 +57,7 @@
 | [2906-construct-product-matrix](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2906-construct-product-matrix) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -398,6 +399,7 @@
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2906-construct-product-matrix](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2906-construct-product-matrix) |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3548-equal-sum-grid-partition-ii) |
@@ -527,6 +529,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2029-stone-game-ix) |
 | [2409-count-days-spent-together](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2409-count-days-spent-together) |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3312-sorted-gcd-pair-queries) |
@@ -627,6 +630,7 @@
 | [1260-shift-2d-grid](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3379-transformed-array) |

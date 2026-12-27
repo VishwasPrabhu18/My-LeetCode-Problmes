@@ -284,6 +284,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3983-subsequence-after-one-replacement) |
 ## Linked List
@@ -620,6 +621,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -703,6 +705,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |

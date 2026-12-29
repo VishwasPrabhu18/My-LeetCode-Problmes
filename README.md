@@ -142,6 +142,7 @@
 | [0015-3sum](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0018-4sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -296,6 +297,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0025-reverse-nodes-in-k-group) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |

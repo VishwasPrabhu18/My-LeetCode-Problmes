@@ -300,6 +300,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0025-reverse-nodes-in-k-group) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
@@ -308,6 +309,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0010-regular-expression-matching) |
+| [0021-merge-two-sorted-lists](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0025-reverse-nodes-in-k-group) |
 | [0486-predict-the-winner](https://github.com/VishwasPrabhu18/My-LeetCode-Problmes/tree/master/0486-predict-the-winner) |
